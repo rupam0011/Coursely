@@ -14,6 +14,7 @@ import {
 import Link from "next/link";
 import api from "../../lib/axios";
 import { ENDPOINTS } from "../../lib/endpoints";
+import Image from "next/image";
 
 export default function StudentDashboard() {
   const [activeView, setActiveView] = useState("home"); // home, courses
@@ -163,7 +164,7 @@ export default function StudentDashboard() {
               <div className="bg-white rounded-[32px] p-12 text-center border border-gray-100 shadow-sm">
                 <Compass className="w-16 h-16 text-gray-300 mx-auto mb-4" />
                 <h3 className="text-xl font-black text-[#101828] mb-2">Ready to start learning?</h3>
-                <p className="text-gray-500 font-medium mb-6">You haven't enrolled in any courses yet.</p>
+                <p className="text-gray-500 font-medium mb-6">You haven&apos;t enrolled in any courses yet.</p>
                 <Link 
                   href="/courses" 
                   className="inline-flex items-center px-8 py-4 font-bold rounded-xl text-white bg-[#7F56D9] hover:bg-[#6941C6] transition-colors"
@@ -176,7 +177,7 @@ export default function StudentDashboard() {
                 {enrolledCourses.slice(0, 3).map((course) => (
                   <div key={course._id} className="group bg-white rounded-[32px] shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all flex flex-col">
                     <div className="relative h-48 w-full bg-gray-200">
-                      <img 
+                      <Image width={1000} height={1000} 
                         src={course.thumbnail !== 'no-photo.jpg' ? course.thumbnail : 'https://via.placeholder.com/400x250'} 
                         alt={course.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -225,7 +226,7 @@ export default function StudentDashboard() {
                 {enrolledCourses.map((course) => (
                   <div key={course._id} className="group bg-white rounded-[32px] shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all flex flex-col">
                     <div className="relative h-48 w-full bg-gray-200">
-                      <img 
+                      <Image width={1000} height={1000} 
                         src={course.thumbnail !== 'no-photo.jpg' ? course.thumbnail : 'https://via.placeholder.com/400x250'} 
                         alt={course.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

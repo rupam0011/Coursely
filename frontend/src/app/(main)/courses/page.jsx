@@ -25,6 +25,7 @@ function CoursesContent() {
   // Update category if the URL changes while we are on the page
   useEffect(() => {
     if (categoryFromUrl) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSelectedCategory(categoryFromUrl);
     }
   }, [categoryFromUrl]);

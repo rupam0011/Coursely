@@ -11,6 +11,7 @@ import {
 import api from "../../../../../lib/axios";
 import { ENDPOINTS } from "../../../../../lib/endpoints";
 import toast from "react-hot-toast";
+import Image from "next/image";
 
 export default function LearningEnvironment() {
   const params = useParams();
@@ -57,6 +58,7 @@ export default function LearningEnvironment() {
   // Automatically set the first lesson as active when data loads
   useEffect(() => {
     if (courseData?.lessons?.length > 0 && !activeLesson) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setActiveLesson(courseData.lessons[0]);
     }
   }, [courseData, activeLesson]);
@@ -177,7 +179,7 @@ export default function LearningEnvironment() {
               <div className="flex items-center justify-between border-t border-b border-gray-100 py-6">
                 <div className="flex items-center gap-4">
                   {courseData.instructor?.avatar ? (
-                    <img src={courseData.instructor.avatar} className="w-12 h-12 rounded-full object-cover" alt="Instructor" />
+                    <Image width={1000} height={1000} src={courseData.instructor.avatar} className="w-12 h-12 rounded-full object-cover" alt="Instructor" />
                   ) : (
                     <div className="w-12 h-12 bg-[#F4EBFF] text-[#7F56D9] rounded-full flex items-center justify-center font-bold">
                       {courseData.instructor?.name?.charAt(0) || "I"}

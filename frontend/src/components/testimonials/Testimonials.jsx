@@ -7,6 +7,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/effect-fade';
 
 import { Quote} from "lucide-react";
+import Image from "next/image";
 
 const Testimonials = () => {
   return (
@@ -33,13 +34,13 @@ const Testimonials = () => {
             {[1, 2, 3, 4].map((i) => (
               <SwiperSlide key={i}>
                 <div className="bg-white p-8 text-center transition-all duration-500 border border-transparent hover:border-[#7F56D9] group shadow-sm hover:shadow-xl">
-                  <img src={`https://i.pravatar.cc/100?img=${i+20}`} className="w-20 h-20 rounded-full mx-auto mb-6 p-1 border-2 border-[#7F56D9]" alt="Student" />
+                  <Image width={1000} height={1000} src={`https://i.pravatar.cc/100?img=${i+20}`} className="w-20 h-20 rounded-full mx-auto mb-6 p-1 border-2 border-[#7F56D9]" alt="Student" />
                   <h5 className="font-black text-lg text-[#181d38]">Student Name</h5>
                   <p className="text-[#7F56D9] font-bold text-sm mb-4">Course Graduate</p>
                   <div className="bg-[#F0FBFC] p-6 relative rounded-lg">
                     <Quote className="absolute top-2 left-2 text-[#7F56D9]/10 w-10 h-10" />
                     <p className="text-gray-500 text-sm leading-relaxed italic">
-                      "Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit."
+                      &quot;Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.&quot;
                     </p>
                   </div>
                 </div>

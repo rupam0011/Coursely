@@ -5,6 +5,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/effect-fade';
+import Image from "next/image";
 
 const Hero = () => {
   return (
@@ -20,7 +21,7 @@ const Hero = () => {
         >
           <SwiperSlide className="relative">
             <div className="absolute inset-0 bg-[#181d38]/70 z-10" />
-            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920" className="absolute inset-0 w-full h-full object-cover" alt="Hero 1" />
+            <Image width={1000} height={1000} src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1920" className="absolute inset-0 w-full h-full object-cover" alt="Hero 1" />
             <div className="container mx-auto px-6 relative z-20 h-full flex items-center">
               <div className="max-w-2xl text-white">
                 <h5 className="text-[#7F56D9] font-black uppercase tracking-widest mb-4 bg-white/10 w-fit px-4 py-1 backdrop-blur-sm">Best Online Courses</h5>
@@ -35,7 +36,7 @@ const Hero = () => {
           </SwiperSlide>
           <SwiperSlide className="relative">
             <div className="absolute inset-0 bg-[#181d38]/70 z-10" />
-            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1920" className="absolute inset-0 w-full h-full object-cover" alt="Hero 2" />
+            <Image width={1000} height={1000} src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1920" className="absolute inset-0 w-full h-full object-cover" alt="Hero 2" />
             <div className="container mx-auto px-6 relative z-20 h-full flex items-center">
                <div className="max-w-2xl text-white">
                 <h5 className="text-[#7F56D9] font-black uppercase tracking-widest mb-4 bg-white/10 w-fit px-4 py-1 backdrop-blur-sm">Expert Instruction</h5>

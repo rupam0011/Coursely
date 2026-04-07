@@ -24,6 +24,7 @@ import {
 import toast from "react-hot-toast";
 import api from "../../lib/axios";
 import { ENDPOINTS } from "../../lib/endpoints";
+import Image from "next/image";
 
 export default function AdminDashboard() {
   const queryClient = useQueryClient();
@@ -408,7 +409,7 @@ export default function AdminDashboard() {
                           className="w-full p-4 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:border-[#7F56D9] transition-colors resize-none"
                         />
                         <p className="text-xs text-gray-400 mt-2">
-                          Separate with commas. These populate the teacher's
+                          Separate with commas. These populate the teacher&apos;s
                           dropdown.
                         </p>
                       </div>
@@ -502,7 +503,7 @@ export default function AdminDashboard() {
                           className="bg-white rounded-[24px] shadow-sm border border-gray-100 overflow-hidden group"
                         >
                           <div className="h-40 w-full relative overflow-hidden bg-gray-100">
-                            <img
+                            <Image width={1000} height={1000}
                               src={category.image}
                               alt={category.name}
                               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"

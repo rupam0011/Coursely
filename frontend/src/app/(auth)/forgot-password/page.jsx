@@ -158,7 +158,7 @@ export default function ForgotPasswordPage() {
                 onClick={() => setStep(1)}
                 className="w-full py-4 font-bold text-gray-500 hover:text-[#101828] transition-colors text-sm"
               >
-                Didn't get the code? Try again
+                Didn&apos;t get the code? Try again
               </button>
             </form>
           </div>

@@ -18,6 +18,7 @@ import Link from "next/link";
 import toast from "react-hot-toast";
 import api from "../../lib/axios";
 import { ENDPOINTS } from "../../lib/endpoints";
+import Image from "next/image";
 
 export default function TeacherDashboard() {
   const queryClient = useQueryClient();
@@ -136,12 +137,13 @@ export default function TeacherDashboard() {
                       className="group bg-white rounded-[32px] shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all"
                     >
                       <div className="relative h-48 w-full bg-gray-200">
-                        <img
+                        <Image width={1000} height={1000}
                           src={
                             course.thumbnail !== "no-photo.jpg"
                               ? course.thumbnail
                               : "https://via.placeholder.com/400x250"
                           }
+                          alt="Course Thumbnail"
                           className="w-full h-full object-cover"
                         />
                         {/* DYNAMIC STATUS LABEL */}
@@ -253,12 +255,13 @@ export default function TeacherDashboard() {
                       className="bg-white p-4 rounded-3xl border border-gray-100 flex items-center justify-between hover:shadow-md transition-shadow"
                     >
                       <div className="flex items-center gap-6">
-                        <img
+                        <Image width={1000} height={1000}
                           src={
                             course.thumbnail !== "no-photo.jpg"
                               ? course.thumbnail
                               : "https://via.placeholder.com/150"
                           }
+                          alt="Course Thumbnail"
                           className="w-24 h-16 rounded-xl object-cover"
                         />
                         <div>

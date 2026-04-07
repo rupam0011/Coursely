@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Star, PlayCircle } from 'lucide-react';
+import Image from 'next/image';
 
 export default function HorizontalCourseCard({ course }) {
   return (
@@ -9,10 +10,12 @@ export default function HorizontalCourseCard({ course }) {
       {/* Thumbnail (Left) */}
       <div className="w-full sm:w-64 h-36 flex-shrink-0 relative overflow-hidden bg-gray-200 rounded-md border border-gray-200">
         {course.thumbnail && course.thumbnail !== "no-photo.jpg" ? (
-          <img 
+          <Image
             src={course.thumbnail} 
             alt={course.title} 
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            width={256}
+            height={144}
           />
         ) : (
           <div className="w-full h-full bg-gradient-to-br from-[#7F56D9] to-[#6941C6] flex items-center justify-center">

@@ -2,6 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { 
   Target, 
   Globe, 
@@ -101,12 +102,12 @@ export default function AboutPage() {
             
             {/* Left Image Grid */}
             <div className="w-full lg:w-1/2 grid grid-cols-2 gap-4">
-              <img 
+              <Image width={1000} height={1000} 
                 src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&auto=format&fit=crop&q=60" 
                 alt="Students learning" 
                 className="w-full h-64 object-cover rounded-2xl rounded-tl-[64px]"
               />
-              <img 
+              <Image width={1000} height={1000} 
                 src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&auto=format&fit=crop&q=60" 
                 alt="Teacher instructing" 
                 className="w-full h-64 object-cover rounded-2xl mt-8"
@@ -116,13 +117,13 @@ export default function AboutPage() {
             {/* Right Text Content */}
             <div className="w-full lg:w-1/2">
               <h2 className="text-3xl md:text-5xl font-black text-[#181d38] mb-6">
-                We're building the classroom of tomorrow.
+                We&apos;re building the classroom of tomorrow.
               </h2>
               <p className="text-gray-600 text-lg mb-6 leading-relaxed">
                 Traditional education is often rigid, expensive, and outdated. We built Coursely to tear down those walls. Our platform empowers industry professionals to share their real-world experience directly with students who are hungry to learn.
               </p>
               <p className="text-gray-600 text-lg mb-8 leading-relaxed">
-                Whether you are looking to pivot your career, pick up a new hobby, or scale your team's skills, we provide the tools, the community, and the expert guidance to get you there.
+                Whether you are looking to pivot your career, pick up a new hobby, or scale your team&apos;s skills, we provide the tools, the community, and the expert guidance to get you there.
               </p>
               
               <ul className="space-y-4">

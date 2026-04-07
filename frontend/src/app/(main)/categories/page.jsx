@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowLeft, Layers, Compass } from "lucide-react";
 import api from "../../../lib/axios"; // Adjust path if necessary based on your folder structure
 import { ENDPOINTS } from "../../../lib/endpoints";
+import Image from "next/image";
 
 export default function AllCategoriesPage() {
   // Fetch all categories from the Admin endpoint
@@ -82,7 +83,7 @@ export default function AllCategoriesPage() {
                 className="group relative h-80 rounded-[24px] overflow-hidden bg-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 block"
               >
                 {/* Background Image */}
-                <img
+                <Image width={1000} height={1000}
                   src={
                     category.image ||
                     "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"

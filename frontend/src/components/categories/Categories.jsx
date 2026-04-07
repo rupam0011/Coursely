@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import api from "../../lib/axios";
 import { ENDPOINTS } from "../../lib/endpoints";
+import Image from "next/image";
 
 const Categories = () => {
   // 1. Fetch from the NEW Category endpoint managed by the Admin
@@ -122,7 +123,7 @@ const Categories = () => {
 const CategoryCard = ({ category, className = "" }) => (
   <Link href={`/courses?category=${encodeURIComponent(category.name)}`}
   className={`relative group overflow-hidden rounded-xl bg-gray-100 block ${className}`}>
-    <img
+    <Image width={1000} height={1000}
       src={category.image} 
       // Added absolute inset-0 to decouple image resolution from grid cell size
       className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"

@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { 
   Book, GraduationCap, Globe, Home, BookOpen, 
   ArrowRight, Star, Clock, Users, Facebook, 
@@ -24,7 +25,7 @@ const Instructors = () => {
             className="group bg-[#F0FBFC] overflow-hidden text-center transition-all duration-500 hover:shadow-2xl"
           >
             <div className="overflow-hidden relative">
-              <img
+              <Image width={1000} height={1000}
                 src={`https://i.pravatar.cc/400?img=${i + 10}`}
                 className="w-full grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
                 alt="Instructor"

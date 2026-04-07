@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { Star, PlayCircle, BarChart, ExternalLink, User } from "lucide-react";
+import Image from "next/image";
 
 export default function CourseCard({ course }) {
   return (
@@ -10,7 +11,7 @@ export default function CourseCard({ course }) {
       <div className="relative">
         <div className="h-56 w-full overflow-hidden bg-gray-200">
           {course.thumbnail && course.thumbnail !== "no-photo.jpg" ? (
-            <img 
+            <Image width={1000} height={1000} 
               src={course.thumbnail} 
               alt={course.title} 
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
@@ -71,7 +72,7 @@ export default function CourseCard({ course }) {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
             {course.instructor?.avatar ? (
-              <img 
+              <Image
                 src={course.instructor.avatar} 
                 alt={course.instructor.name} 
                 className="w-10 h-10 rounded-full object-cover" 

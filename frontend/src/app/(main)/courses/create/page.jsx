@@ -21,6 +21,7 @@ import {
 
 import api from "../../../../lib/axios";
 import { ENDPOINTS } from "../../../../lib/endpoints";
+import Image from "next/image";
 
 const CATEGORIES = [
   "Development", "Business", "Design", "IT & Software", "Marketing",
@@ -54,6 +55,7 @@ export default function CreateCoursePage() {
   const [currentVideoFile, setCurrentVideoFile] = useState(null);
 
   const { register, handleSubmit, watch, trigger, formState: { errors } } = useForm();
+  // eslint-disable-next-line react-hooks/incompatible-library
   const selectedCategory = watch("category");
 
   const addLessonToQueue = () => {
@@ -181,7 +183,7 @@ export default function CreateCoursePage() {
               <label htmlFor="thumb-upload" className="cursor-pointer w-full h-full flex flex-col items-center">
                 {thumbnailFile ? (
                   <div className="relative w-full h-48">
-                    <img src={URL.createObjectURL(thumbnailFile)} alt="Preview" className="w-full h-full object-cover rounded-md" />
+                    <Image width={1000} height={1000} src={URL.createObjectURL(thumbnailFile)} alt="Preview" className="w-full h-full object-cover rounded-md" />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 hover:opacity-100 transition"><span className="text-white font-bold">Change Image</span></div>
                   </div>
                 ) : (

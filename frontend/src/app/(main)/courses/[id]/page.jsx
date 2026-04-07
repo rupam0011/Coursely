@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import api from "../../../../lib/axios";
 import { ENDPOINTS } from "../../../../lib/endpoints";
+import Image from "next/image";
 
 // Helper function to load Razorpay script dynamically
 const loadRazorpayScript = () => {
@@ -255,7 +256,7 @@ export default function CourseDetailsPage() {
             <div className="flex flex-wrap items-center gap-6 text-sm">
               <div className="flex items-center gap-3">
                 {course.instructor?.avatar ? (
-                  <img
+                  <Image width={1000} height={1000}
                     src={course.instructor.avatar}
                     alt="Instructor"
                     className="w-10 h-10 rounded-full object-cover shadow-sm"
@@ -298,7 +299,7 @@ export default function CourseDetailsPage() {
               />
             ) : (
               <>
-                <img
+                <Image width={1000} height={1000}
                   src={
                     course.thumbnail !== "no-photo.jpg"
                       ? course.thumbnail
@@ -340,7 +341,7 @@ export default function CourseDetailsPage() {
                 <br />
                 In this course, you will take you from the fundamentals and
                 concepts all the way through a number of best practices and
-                techniques. By the end of the course, you'll be all set to put
+                techniques. By the end of the course, you&apos;ll be all set to put
                 these principles to work.
               </div>
             </div>
@@ -348,7 +349,7 @@ export default function CourseDetailsPage() {
             {/* What You'll Learn */}
             <div className="mb-12">
               <h2 className="text-2xl font-black text-[#181d38] mb-6">
-                What You'll Learn In This Course:
+                What You&apos;ll Learn In This Course:
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {whatYouWillLearn.map((item, index) => (
@@ -409,7 +410,7 @@ export default function CourseDetailsPage() {
             <div className="mb-12 border border-gray-100 rounded-xl p-6 sm:p-8 bg-[#F9F5FF]/30 shadow-sm">
               <div className="flex flex-col sm:flex-row gap-6 items-start">
                 {course.instructor?.avatar ? (
-                  <img
+                  <Image width={1000} height={1000}
                     src={course.instructor.avatar}
                     alt="Instructor"
                     className="w-24 h-24 rounded-full object-cover shadow-md border-4 border-white"
@@ -444,7 +445,7 @@ export default function CourseDetailsPage() {
                   reviews.map((review) => (
                     <div key={review._id} className="flex gap-4">
                       {review.user?.avatar ? (
-                        <img src={review.user.avatar} alt="User" className="w-12 h-12 rounded-full object-cover flex-shrink-0 border border-gray-200" />
+                        <Image width={1000} height={1000} src={review.user.avatar} alt="User" className="w-12 h-12 rounded-full object-cover flex-shrink-0 border border-gray-200" />
                       ) : (
                         <div className="w-12 h-12 bg-gray-200 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-gray-500">
                           {review.user?.name?.charAt(0) || "U"}

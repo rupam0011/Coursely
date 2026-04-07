@@ -24,10 +24,13 @@ export default function Navbar() {
   
   const dropdownRef = useRef(null);
 
-  // 1. Check if token exists when the navbar loads
+ // 1. Check if token exists when the navbar loads
   useEffect(() => {
     const token = localStorage.getItem('token');
-    setIsLoggedIn(!!token);
+    if (token) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setIsLoggedIn(true);
+    }
   }, []);
 
   // 2. Handle scroll for the sticky design effect

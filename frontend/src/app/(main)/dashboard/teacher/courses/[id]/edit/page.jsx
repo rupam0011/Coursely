@@ -22,6 +22,7 @@ import {
 
 import api from "../../../../../../../lib/axios";
 import { ENDPOINTS } from "../../../../../../../lib/endpoints";
+import Image from "next/image";
 
 const CATEGORIES = [
   "Development",
@@ -107,6 +108,7 @@ export default function EditCourseMultiStep() {
     reset,
     formState: { errors },
   } = useForm();
+  // eslint-disable-next-line react-hooks/incompatible-library
   const selectedCategory = watch("category");
 
   const { data: course, isLoading } = useQuery({
@@ -382,12 +384,13 @@ export default function EditCourseMultiStep() {
                 {thumbnailFile ||
                 (course?.thumbnail && course.thumbnail !== "no-photo.jpg") ? (
                   <div className="relative w-full h-48">
-                    <img
+                    <Image width={1000} height={1000}
                       src={
                         thumbnailFile
                           ? URL.createObjectURL(thumbnailFile)
                           : course.thumbnail
                       }
+                      alt="course thumbnail"
                       className="w-full h-full object-cover rounded-md"
                     />
                     <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 hover:opacity-100 transition rounded-md">

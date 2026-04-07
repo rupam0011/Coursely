@@ -40,11 +40,13 @@ const Footer = () => {
           <div className="space-y-8">
             <h4 className="text-xl font-black border-l-4 border-[#7F56D9] pl-4">Follow Us</h4>
             <div className="flex gap-3">
-              {[<Facebook/>, <Twitter/>, <Instagram/>].map((icon, i) => (
+              <div className="flex gap-3">
+              {[Facebook, Twitter, Instagram].map((Icon, i) => (
                 <button key={i} className="w-12 h-12 bg-white/5 flex items-center justify-center hover:bg-[#7F56D9] hover:-translate-y-1 transition-all rounded-xl border border-white/10">
-                  {React.cloneElement(icon, { size: 20 })}
+                  <Icon size={20} />
                 </button>
               ))}
+            </div>
             </div>
           </div>
         </div>

@@ -6,13 +6,14 @@ import {
   ChevronLeft, ChevronRight, Quote
 } from "lucide-react";
 import Link from 'next/link';
+import Image from "next/image";
 
 const About = () => {
   return (
     <section className="py-24 container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         <div className="relative group">
           <div className="absolute -inset-4 bg-[#7F56D9]/10 rounded-2xl group-hover:bg-[#7F56D9]/20 transition-all"></div>
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800" className="relative w-full h-[500px] object-cover rounded-xl shadow-2xl" alt="About" />
+          <Image width={1000} height={1000} src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800" className="relative w-full h-[500px] object-cover rounded-xl shadow-2xl" alt="About" />
         </div>
         <div className="space-y-6">
           <div className="flex items-center gap-3">
